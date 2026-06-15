@@ -1,0 +1,6 @@
+{
+  "name": "GameHub",
+  "description": "A modern portal hosting 15+ instant unblocked browser-based games with analytics, high scores, and user reviews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
